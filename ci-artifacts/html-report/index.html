@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Playwright Tests report</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+ body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:2rem;color:#1f2328}
+ h1{font-size:1.4rem;margin:0 0 .5rem} .muted{color:#656d76}
+ .cards{display:flex;gap:.75rem;margin:1rem 0 1.5rem;flex-wrap:wrap}
+ .card{border:1px solid #d0d7de;border-radius:8px;padding:.6rem 1rem;min-width:7rem}
+ .card b{display:block;font-size:1.4rem}
+ table{border-collapse:collapse;width:100%} th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid #eaeef2;vertical-align:top}
+ th{font-size:.8rem;text-transform:uppercase;color:#656d76} .num{text-align:right;font-variant-numeric:tabular-nums}
+ .badge{border-radius:999px;padding:.1rem .55rem;font-size:.8rem;font-weight:600}
+ .badge.passed{background:#dafbe1;color:#1a7f37} .badge.failed{background:#ffebe9;color:#cf222e}
+ .badge.flaky{background:#fff8c5;color:#9a6700} .badge.skipped{background:#eaeef2;color:#57606a}
+ pre{white-space:pre-wrap;font-size:.8rem;background:#f6f8fa;padding:.6rem;border-radius:6px;max-height:20rem;overflow:auto}
+</style></head><body>
+<h1>Playwright Tests</h1>
+<div class="muted">Merged from 4 shard(s). Traces (.zip) open with
+<code>mvn exec:java -e -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="show-trace trace.zip"</code>
+or by dropping them on <a href="https://trace.playwright.dev">trace.playwright.dev</a>.</div>
+<div class="cards">
+ <div class="card"><b>7</b>total</div>
+ <div class="card"><b>7</b>passed</div>
+ <div class="card"><b>0</b>flaky</div>
+ <div class="card"><b>0</b>failed</div>
+ <div class="card"><b>0</b>skipped</div>
+</div>
+<table><thead><tr><th>Status</th><th>Class</th><th>Test</th><th>Shard</th><th class="num">Time</th><th>Attachments</th></tr></thead>
+<tbody>
+<tr class="passed"><td><span class="badge passed">passed</span></td><td>NoSkippedTestsTest</td><td>noDisabledOrFocusedTestsAreCommitted</td><td>4</td><td class="num">0.1s</td><td></td></tr>
+<tr class="passed"><td><span class="badge passed">passed</span></td><td>BuyProductTest</td><td>buyProduct</td><td>2</td><td class="num">7.5s</td><td></td></tr>
+<tr class="passed"><td><span class="badge passed">passed</span></td><td>CompareProductsTest</td><td>compareProducts</td><td>4</td><td class="num">9.4s</td><td></td></tr>
+<tr class="passed"><td><span class="badge passed">passed</span></td><td>LoginTest</td><td>invalidLoginUser</td><td>4</td><td class="num">8.9s</td><td></td></tr>
+<tr class="passed"><td><span class="badge passed">passed</span></td><td>LoginTest</td><td>loginUser</td><td>1</td><td class="num">9.0s</td><td></td></tr>
+<tr class="passed"><td><span class="badge passed">passed</span></td><td>RegisterTest</td><td>registerUser</td><td>3</td><td class="num">6.8s</td><td></td></tr>
+<tr class="passed"><td><span class="badge passed">passed</span></td><td>ResetPasswordTest</td><td>forgotPassword</td><td>2</td><td class="num">6.1s</td><td></td></tr>
+</tbody></table>
+</body></html>

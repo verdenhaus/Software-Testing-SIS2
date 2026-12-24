@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites name="Playwright Tests" tests="7" failures="0" errors="0" skipped="0" time="47.676">
+  <testsuite name="guard.NoSkippedTestsTest" tests="1" failures="0" errors="0" skipped="0" time="0.057">
+    <testcase name="noDisabledOrFocusedTestsAreCommitted" classname="guard.NoSkippedTestsTest" time="0.057" />
+  </testsuite>
+  <testsuite name="tests.BuyProductTest" tests="1" failures="0" errors="0" skipped="0" time="7.494">
+    <testcase name="buyProduct" classname="tests.BuyProductTest" time="7.494" />
+  </testsuite>
+  <testsuite name="tests.CompareProductsTest" tests="1" failures="0" errors="0" skipped="0" time="9.372">
+    <testcase name="compareProducts" classname="tests.CompareProductsTest" time="9.372" />
+  </testsuite>
+  <testsuite name="tests.LoginTest" tests="2" failures="0" errors="0" skipped="0" time="17.888">
+    <testcase name="loginUser" classname="tests.LoginTest" time="8.962" />
+    <testcase name="invalidLoginUser" classname="tests.LoginTest" time="8.926" />
+  </testsuite>
+  <testsuite name="tests.RegisterTest" tests="1" failures="0" errors="0" skipped="0" time="6.780">
+    <testcase name="registerUser" classname="tests.RegisterTest" time="6.78" />
+  </testsuite>
+  <testsuite name="tests.ResetPasswordTest" tests="1" failures="0" errors="0" skipped="0" time="6.085">
+    <testcase name="forgotPassword" classname="tests.ResetPasswordTest" time="6.085" />
+  </testsuite>
+</testsuites>

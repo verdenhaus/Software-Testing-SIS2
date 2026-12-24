@@ -15,7 +15,7 @@ The test cases are described in [Description.md](Description.md). AI usage is in
 - starts its own copy of the toolshop in Docker on the runner, seeds the database and waits until the UI (`localhost:4200`) and API (`localhost:8091`) answer (see [Why the shop runs in Docker](#why-the-shop-runs-in-docker));
 - runs the full suite, with no filters, split into 4 shards in parallel (`SHARD=i/4`, see below);
 - the `Merge reports` job merges the shards' JUnit XML into one JUnit file and one HTML report, and publishes a test summary check (`Playwright test results`);
-- artefacts: `playwright-report` (HTML), `test-results-N` (traces, failure screenshots, per-shard JUnit), `junit-report` (merged JUnit), kept for 14 days. Shards and the merge job run even when tests fail (`if: !cancelled()`, `fail-fast: false`), and the container logs are printed when a shard fails.
+- artefacts: `playwright-report` (HTML), `test-results-N` (traces, failure screenshots, per-shard JUnit), `junit-report` (merged JUnit), kept for 90 days. Shards and the merge job run even when tests fail (`if: !cancelled()`, `fail-fast: false`), and the container logs are printed when a shard fails.
 
 **CI settings** (`pom.xml`, profile `ci`, switched on automatically when the `CI` environment variable is set; GitHub Actions sets it):
 
@@ -64,7 +64,7 @@ A fresh database per run has another benefit: the shared demo accounts on the li
 | Runs on push and on pull request | [push run](https://github.com/verdenhaus/Software-Testing-SIS2/actions/runs/45035508960), [pull request run](https://github.com/verdenhaus/Software-Testing-SIS2/actions/runs/45035513520) |
 | Cached dependencies | `setup-java` step log of a later run reports the Maven cache was restored: ![cache restored](screenshots/CI/cache-restored.png) |
 | Full suite, 4 shards in parallel + merge | ![run graph](screenshots/CI/run-graph.png) |
-| HTML report and traces as artefacts (14 days) | `playwright-report`, `test-results-1…4`, `junit-report` on each run page; a trace opened in trace.playwright.dev: ![trace](screenshots/CI/trace.png) |
+| HTML report and traces as artefacts (90 days) | `playwright-report`, `test-results-1…4`, `junit-report` on each run page; a trace opened in trace.playwright.dev: ![trace](screenshots/CI/trace.png) |
 | CI-specific configuration (`forbidOnly`) | [run with a committed `@Disabled` test](https://github.com/verdenhaus/Software-Testing-SIS2/actions/runs/45038044703) fails on `NoSkippedTestsTest` |
 | Status badge for `main` | Badge at the top of this README |
 
